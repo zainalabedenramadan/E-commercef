@@ -1,0 +1,133 @@
+.amazon-dashboard {
+  padding: 30px;
+  background: #eaeded;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.amazon-title {
+  color: #232f3e;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.amazon-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.amazon-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.amazon-input,
+.amazon-select,
+.amazon-textarea,
+.amazon-file-input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.amazon-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.amazon-input:focus,
+.amazon-select:focus,
+.amazon-textarea:focus {
+  outline: none;
+  border-color: #ff9900;
+  box-shadow: 0 0 5px rgba(255,153,0,0.4);
+}
+
+.amazon-preview-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.amazon-product-image {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.amazon-btn-primary {
+  background: #ff9900;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.amazon-btn-primary:hover {
+  background: #e68a00;
+}
+
+.amazon-btn-edit {
+  background: #007185;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.amazon-btn-delete {
+  background: #d13212;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.amazon-table-wrapper {
+  overflow-x: auto;
+}
+
+.amazon-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.amazon-table th {
+  background: #232f3e;
+  color: white;
+  padding: 12px;
+}
+
+.amazon-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.amazon-table tr:hover {
+  background: #f7f7f7;
+}
+
+.amazon-loading {
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #ff9900;
+}
+
+.amazon-full {
+  width: 100%;
+}

@@ -1,0 +1,128 @@
+.login-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f3f3;
+}
+
+.login-card {
+  width: 360px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.login-title {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* inputs */
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  padding: 10px;
+  border: 1px solid #a6a6a6;
+  border-radius: 4px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #e77600;
+  box-shadow: 0 0 3px 2px rgba(228,121,17,0.2);
+}
+
+/* زر تسجيل الدخول */
+.login-btn {
+  width: 100%;
+  background: #f0c14b;
+  border: 1px solid #a88734;
+  color: #111;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  background: #e2b33c;
+}
+
+.login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* spinner */
+.spinner-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #111;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* register link */
+.register-link {
+  background: none;
+  border: none;
+  color: #0066c0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
+/* messages */
+.alert {
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.alert.error {
+  background: #ffe5e5;
+  color: #c40000;
+}
+
+.alert.success {
+  background: #e7f7e7;
+  color: #0a7a2f;
+}

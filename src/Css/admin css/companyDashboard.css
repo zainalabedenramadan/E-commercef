@@ -1,0 +1,96 @@
+.amazon-dashboard {
+  padding: 30px;
+  background: #eaeded;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.amazon-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.amazon-title {
+  color: #232f3e;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.amazon-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.amazon-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.amazon-input:focus {
+  outline: none;
+  border-color: #ff9900;
+  box-shadow: 0 0 5px rgba(255,153,0,0.4);
+}
+
+.amazon-btn-primary {
+  background: #ff9900;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.amazon-btn-primary:hover {
+  background: #e68a00;
+}
+
+.amazon-table-wrapper {
+  overflow-x: auto;
+}
+
+.amazon-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.amazon-table th {
+  background: #232f3e;
+  color: white;
+  padding: 12px;
+}
+
+.amazon-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.amazon-table tr:hover {
+  background: #f8f8f8;
+}
+
+.amazon-btn-edit {
+  background: #007185;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.amazon-btn-delete {
+  background: #d13212;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}

@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef3f8;
+  color: #111;
+  margin: 0;
+}
+
+.register-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  background: linear-gradient(135deg, #eef3f8 0%, #dfe7ef 100%);
+}
+
+.register-card {
+  width: min(460px, 100%);
+  background: #fff;
+  padding: 34px;
+  border-radius: 24px;
+  box-shadow: 0 22px 60px rgba(15, 17, 17, 0.12);
+}
+
+.register-container h2 {
+  margin-bottom: 22px;
+  color: #111;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.register-container input {
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid #d5d9d9;
+  outline: none;
+  background: #f7f8f8;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-container input:focus {
+  border-color: #131921;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(19, 25, 33, 0.08);
+}
+
+.register-container button {
+  background: #ffd814;
+  color: #111;
+  border: none;
+  padding: 14px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 800;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.register-container button:hover {
+  transform: translateY(-1px);
+  opacity: 0.98;
+}
+
+.register-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.alert {
+  padding: 14px;
+  border-radius: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.alert.error {
+  background: #fee2e2;
+  color: #b12704;
+}
+
+.alert.success {
+  background: #fff7d7;
+  color: #444000;
+}
+
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 12px;
+  color: #4b5563;
+}
+
+.register-text span {
+  color: #131921;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}

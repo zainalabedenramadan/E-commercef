@@ -1,0 +1,81 @@
+.amazon-dashboard {
+  padding: 30px;
+  background: #eaeded;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.amazon-title {
+  color: #232f3e;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.amazon-card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.amazon-table-wrapper {
+  overflow-x: auto;
+}
+
+.amazon-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.amazon-table th {
+  background: #232f3e;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+.amazon-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.amazon-table tr:hover {
+  background: #f8f8f8;
+}
+
+.amazon-btn-delete {
+  background: #d13212;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.amazon-btn-delete:hover {
+  background: #b12704;
+}
+
+/* حالات الطلب */
+.amazon-status {
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.amazon-status-p {
+  color: #b7791f;
+  background: #fff7e6;
+}
+
+.amazon-status-C {
+  color: #007600;
+  background: #e8f5e9;
+}
+
+.amazon-status-f {
+  color: #c62828;
+  background: #ffebee;
+}

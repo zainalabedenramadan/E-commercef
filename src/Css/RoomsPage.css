@@ -1,0 +1,156 @@
+/* الخلفية العامة */
+.container {
+  padding: 20px;
+  background: #f3f3f3;
+  min-height: 100vh;
+}
+
+/* header مثل Amazon بسيط */
+.header {
+  background: #131921;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.header button {
+  background: #f0c14b;
+  border: 1px solid #a88734;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.header button:hover {
+  background: #e2b33c;
+}
+
+/* زر تفعيل الصوت */
+.enable-audio {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.enable-audio:hover {
+  border-color: #e77600;
+  box-shadow: 0 0 5px rgba(228,121,17,0.2);
+}
+
+/* الغرف */
+.room {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.room:hover {
+  border-color: #e77600;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+/* أعلى الكرت */
+.room-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.room-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.room-info h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+}
+
+/* avatar */
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.avatar.default {
+  background: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* badge (عدد الرسائل) */
+.badge {
+  background: #f0c14b;
+  color: #111;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid #a88734;
+}
+
+/* التاريخ */
+.date {
+  font-size: 12px;
+  color: #666;
+}
+
+/* لا يوجد غرف */
+.no-rooms {
+  text-align: center;
+  color: #666;
+  margin-top: 40px;
+}
+
+/* footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 12px;
+  color: #666;
+  margin-top: 20px;
+}
+.enable-audio {
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.enable-audio:hover {
+  background: #f7ca00;
+}
